@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T18:08:15.815916+00:00",
+  "generated_at": "2026-11-30T16:30:09.499843+00:00",
   "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-  "model_count": 5281,
+  "model_count": 5282,
   "models": [
     {
       "model": "abliteration/abliterated-model",
@@ -43344,6 +43344,22 @@
       "supports_function_calling": true,
       "supports_reasoning": false,
       "supports_prompt_caching": false,
+      "supports_web_search": false,
+      "tpm": null,
+      "rpm": null
+    },
+    {
+      "model": "fireworks_ai/accounts/fireworks/models/inkling-2-mini",
+      "provider": "fireworks_ai",
+      "input_usd_per_mtok": 0.15,
+      "output_usd_per_mtok": 0.5,
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "mode": "chat",
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_reasoning": true,
+      "supports_prompt_caching": true,
       "supports_web_search": false,
       "tpm": null,
       "rpm": null
