@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T20:48:32.799352+00:00",
+  "generated_at": "2026-12-15T04:49:43.228043+00:00",
   "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-  "model_count": 5478,
+  "model_count": 5480,
   "models": [
     {
       "model": "abliteration/abliterated-model",
@@ -81521,6 +81521,38 @@
       "supports_reasoning": true,
       "supports_prompt_caching": false,
       "supports_web_search": true,
+      "tpm": null,
+      "rpm": null
+    },
+    {
+      "model": "vertex_ai/gemini-transcribe-1",
+      "provider": "vertex_ai",
+      "input_usd_per_mtok": 1.25,
+      "output_usd_per_mtok": 7.5,
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 262144,
+      "mode": "audio_transcription",
+      "supports_vision": false,
+      "supports_function_calling": false,
+      "supports_reasoning": false,
+      "supports_prompt_caching": false,
+      "supports_web_search": false,
+      "tpm": null,
+      "rpm": null
+    },
+    {
+      "model": "vertex_ai/gemini-transcribe-live-1",
+      "provider": "vertex_ai",
+      "input_usd_per_mtok": 2.5,
+      "output_usd_per_mtok": 15.0,
+      "max_input_tokens": 32768,
+      "max_output_tokens": 8192,
+      "mode": "audio_transcription",
+      "supports_vision": false,
+      "supports_function_calling": false,
+      "supports_reasoning": false,
+      "supports_prompt_caching": false,
+      "supports_web_search": false,
       "tpm": null,
       "rpm": null
     },
